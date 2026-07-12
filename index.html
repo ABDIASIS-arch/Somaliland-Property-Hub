@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Somaliland Property Hub | Luxury Real Estate</title>
+    <meta name="description" content="Discover premium residential, commercial, and land properties in Somaliland. Experience professional real estate services.">
+    <meta name="keywords" content="Somaliland Real Estate, Luxury Properties, Hargeisa Houses, Land for Sale, Commercial Property">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header id="main-header" class="site-header">
+        <div class="container header-container">
+            <a href="#" class="logo" aria-label="Somaliland Property Hub Home">
+                <span class="logo-accent">Somaliland</span> Property Hub
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu" aria-label="Main Navigation">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#categories" class="nav-link">Categories</a></li>
+                    <li><a href="#properties" class="nav-link">Properties</a></li>
+                    <li><a href="#about" class="nav-link">Why Us</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#agents" class="nav-link">Agents</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Dark/Light Mode">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <a href="#contact" class="btn btn-primary btn-nav">Get in Touch</a>
+                <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Navigation Menu" aria-expanded="false">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-bg-overlay"></div>
+            <div class="container hero-container">
+                <div class="hero-content reveal">
+                    <span class="hero-subtitle">The Gateway to Modern Living</span>
+                    <h1 class="hero-title">Exclusive Luxury Estates in Somaliland</h1>
+                    <p class="hero-description">Discover curated high-end residential, commercial, and premium land parcels matched precisely with your investment portfolio.</p>
+                    <div class="hero-buttons">
+                        <a href="#properties" class="btn btn-primary">Browse Properties</a>
+                        <a href="#about" class="btn btn-secondary">Learn More</a>
+                    </div>
+                </div>
+
+                <!-- Search/Filter Panel -->
+                <div class="search-panel glass-panel reveal delayed-1">
+                    <form id="search-form" class="search-form">
+                        <div class="form-group">
+                            <label for="filter-location"><i class="fa-solid fa-location-dot"></i> Location</label>
+                            <select id="filter-location">
+                                <option value="all">All Locations</option>
+                                <option value="hargeisa">Hargeisa</option>
+                                <option value="berbera">Berbera</option>
+                                <option value="borama">Borama</option>
+                                <option value="borama">Borco</option>
+                                <option value="borama">Ceerigabo</option>
+                                <option value="borama">laascanod</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="filter-type"><i class="fa-solid fa-house"></i> Property Type</label>
+                            <select id="filter-type">
+                                <option value="all">All Types</option>
+                                <option value="house">House</option>
+                                <option value="apartment">Apartment</option>
+                                <option value="land">Land</option>
+                                <option value="commercial">Commercial</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="filter-price"><i class="fa-solid fa-money-bill-wave"></i> Price Range</label>
+                            <select id="filter-price">
+                                <option value="all">Any Price</option>
+                                <option value="under-150k">Under $150,000</option>
+                                <option value="150k-300k">$150,000 - $300,000</option>
+                                <option value="over-300k">Over $300,000</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-search">
+                            <i class="fa-solid fa-magnifying-glass"></i> Search
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories Section -->
+        <section id="categories" class="categories-section section-padding">
+            <div class="container">
+                <div class="section-header text-center reveal">
+                    <span class="section-subtitle">Browse by Category</span>
+                    <h2 class="section-title">Specialized Property Portfolios</h2>
+                    <p class="section-desc">Explore our comprehensive directories categorized to match your exact spatial and investment requirements.</p>
+                </div>
+                <div class="categories-grid">
+                    <div class="category-card glass-card reveal" data-category="house">
+                        <div class="category-icon-wrapper">
+                            <i class="fa-solid fa-house-chimney"></i>
+                        </div>
+                        <h3>Luxury Houses</h3>
+                        <p>Architectural masterpieces tailored for elegant family living.</p>
+                    </div>
+                    <div class="category-card glass-card reveal" data-category="apartment">
+                        <div class="category-icon-wrapper">
+                            <i class="fa-solid fa-building"></i>
+                        </div>
+                        <h3>Modern Apartments</h3>
+                        <p>High-rise and urban units offering premium convenience.</p>
+                    </div>
+                    <div class="category-card glass-card reveal" data-category="land">
+                        <div class="category-icon-wrapper">
+                            <i class="fa-solid fa-mountain"></i>
+                        </div>
+                        <h3>Prime Land</h3>
+                        <p>Strategic zones and acreage ideal for custom developments.</p>
+                    </div>
+                    <div class="category-card glass-card reveal" data-category="commercial">
+                        <div class="category-icon-wrapper">
+                            <i class="fa-solid fa-store"></i>
+                        </div>
+                        <h3>Commercial Properties</h3>
+                        <p>Offices, showrooms, and industrial complexes in thriving zones.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Properties -->
+        <section id="properties" class="properties-section section-padding section-light-bg">
+            <div class="container">
+                <div class="section-header reveal">
+                    <div>
+                        <span class="section-subtitle">Exquisite Selection</span>
+                        <h2 class="section-title">Our Featured Listings</h2>
+                    </div>
+                    <div class="filter-controls">
+                        <button class="filter-btn active" data-filter="all">All Properties</button>
+                        <button class="filter-btn" data-filter="house">Houses</button>
+                        <button class="filter-btn" data-filter="apartment">Apartments</button>
+                        <button class="filter-btn" data-filter="land">Land</button>
+                        <button class="filter-btn" data-filter="commercial">Commercial</button>
+                    </div>
+                </div>
+
+                <div class="properties-grid" id="properties-grid">
+                    <!-- Property 1 -->
+                    <div class="property-card glass-card reveal" data-type="house" data-location="hargeisa" data-price="350000">
+                        <div class="property-image-container">
+                            <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=80" alt="Luxury Villa" class="property-img">
+                            <span class="property-badge sale">For Sale</span>
+                            <span class="property-tag">House</span>
+                        </div>
+                        <div class="property-details">
+                            <div class="property-price">$350,000</div>
+                            <h3 class="property-title">The Royal Oasis Villa</h3>
+                            <p class="property-location"><i class="fa-solid fa-location-dot"></i> Sha'ab Area, Hargeisa</p>
+                            <div class="property-amenities">
+                                <span><i class="fa-solid fa-bed"></i> 5 Beds</span>
+                                <span><i class="fa-solid fa-bath"></i> 4 Baths</span>
+                                <span><i class="fa-solid fa-ruler-combined"></i> 450 m²</span>
+                            </div>
+                            <div class="property-footer">
+                                <a href="#contact" class="btn btn-outline btn-full">Inquire Details</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Property 2 -->
+                    <div class="property-card glass-card reveal" data-type="apartment" data-location="hargeisa" data-price="120000">
+                        <div class="property-image-container">
+                            <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=800&q=80" alt="Penthouse Apartment" class="property-img">
+                            <span class="property-badge rent">For Rent</span>
+                            <span class="property-tag">Apartment</span>
+                        </div>
+                        <div class="property-details">
+                            <div class="property-price">$120,000</div>
+                            <h3 class="property-title">Highline Panoramic Penthouse</h3>
+                            <p class="property-location"><i class="fa-solid fa-location-dot"></i> Jigjiga Yar, Hargeisa</p>
+                            <div class="property-amenities">
+                                <span><i class="fa-solid fa-bed"></i> 3 Beds</span>
+                                <span><i class="fa-solid fa-bath"></i> 2 Baths</span>
+                                <span><i class="fa-solid fa-ruler-combined"></i> 180 m²</span>
+                            </div>
+                            <div class="property-footer">
+                                <a href="#contact" class="btn btn-outline btn-full">Inquire Details</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Property 3 -->
+                    <div class="property-card glass-card reveal" data-type="land" data-location="berbera" data-price="220000">
+                        <div class="property-image-container">
+                            <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800&q=80" alt="Beachfront Land" class="property-img">
+                            <span class="property-badge sale">For Sale</span>
+                            <span class="property-tag">Land</span>
+                        </div>
+                        <div class="property-details">
+                            <div class="property-price">$220,000</div>
+                            <h3 class="property-title">Beachfront Commercial Acreage</h3>
+                            <p class="property-location"><i class="fa-solid fa-location-dot"></i> Coastal Strip, Berbera</p>
+                            <div class="property-amenities">
+                                <span><i class="fa-solid fa-ruler-combined"></i> 2,500 m²</span>
+                                <span><i class="fa-solid fa-road"></i> Main Access</span>
+                            </div>
+                            <div class="property-footer">
+                                <a href="#contact" class="btn btn-outline btn-full">Inquire Details</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Property 4 -->
+                    <div class="property-card glass-card reveal" data-type="commercial" data-location="hargeisa" data-price="450000">
+                        <div class="property-image-container">
+                            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80" alt="Commercial Building" class="property-img">
+                            <span class="property-badge sale">For Sale</span>
+                            <span class="property-tag">Commercial</span>
+                        </div>
+                        <div class="property-details">
+                            <div class="property-price">$450,000</div>
+                            <h3 class="property-title">Downtown Corporate Complex</h3>
+                            <p class="property-location"><i class="fa-solid fa-location-dot"></i> Road 1, Hargeisa</p>
+                            <div class="property-amenities">
+                                <span><i class="fa-solid fa-building"></i> 4 Floors</span>
+                                <span><i class="fa-solid fa-warehouse"></i> Parking</span>
+                                <span><i class="fa-solid fa-ruler-combined"></i> 800 m²</span>
+                            </div>
+                            <div class="property-footer">
+                                <a href="#contact" class="btn btn-outline btn-full">Inquire Details</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Property 5 -->
+                    <div class="property-card glass-card reveal" data-type="house" data-location="borama" data-price="145000">
+                        <div class="property-image-container">
+                            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80" alt="Suburban Home" class="property-img">
+                            <span class="property-badge sale">For Sale</span>
+                            <span class="property-tag">House</span>
+                        </div>
+                        <div class="property-details">
+                            <div class="property-price">$145,000</div>
+                            <h3 class="property-title">Hillcrest Executive Villa</h3>
+                            <p class="property-location"><i class="fa-solid fa-location-dot"></i> Hills District, Borama</p>
+                            <div class="property-amenities">
+                                <span><i class="fa-solid fa-bed"></i> 4 Beds</span>
+                                <span><i class="fa-solid fa-bath"></i> 3 Baths</span>
+                                <span><i class="fa-solid fa-ruler-combined"></i> 320 m²</span>
+                            </div>
+                            <div class="property-footer">
+                                <a href="#contact" class="btn btn-outline btn-full">Inquire Details</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Property 6 -->
+                    <div class="property-card glass-card reveal" data-type="apartment" data-location="berbera" data-price="85000">
+                        <div class="property-image-container">
+                            <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80" alt="Seaview Condo" class="property-img">
+                            <span class="property-badge rent">For Rent</span>
+                            <span class="property-tag">Apartment</span>
+                        </div>
+                        <div class="property-details">
+                            <div class="property-price">$85,000</div>
+                            <h3 class="property-title">The Portside Luxury Condo</h3>
+                            <p class="property-location"><i class="fa-solid fa-location-dot"></i> Port Area, Berbera</p>
+                            <div class="property-amenities">
+                                <span><i class="fa-solid fa-bed"></i> 2 Beds</span>
+                                <span><i class="fa-solid fa-bath"></i> 2 Baths</span>
+                                <span><i class="fa-solid fa-ruler-combined"></i> 130 m²</span>
+                            </div>
+                            <div class="property-footer">
+                                <a href="#contact" class="btn btn-outline btn-full">Inquire Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us -->
+        <section id="about" class="about-section section-padding">
+            <div class="container about-container">
+                <div class="about-image-side reveal">
+                    <div class="about-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80" alt="Interior Architecture" class="about-img-main">
+                        <div class="about-badge glass-panel">
+                            <i class="fa-solid fa-award"></i>
+                            <div>
+                                <h4>Premium Quality</h4>
+                                <p>Standard Certified Properties</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content-side reveal">
+                    <span class="section-subtitle">Excellence Uncompromised</span>
+                    <h2 class="section-title">The Premier Real Estate Standard</h2>
+                    <p class="section-desc">At Somaliland Property Hub, we streamline the complexities of property transactions by integrating top-tier industry knowledge, local expertise, and transparent transaction methodologies.</p>
+                    
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                            <div>
+                                <h4>Vetted Property Portfolios</h4>
+                                <p>Every plot, residence, and commercial complex undergoes robust background and legal checks before entry into our listing system.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fa-solid fa-handshake"></i></div>
+                            <div>
+                                <h4>Experienced Counsel</h4>
+                                <p>Dedicated account managers skilled in regional property law and market dynamics guide you from initial search to signing.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fa-solid fa-coins"></i></div>
+                            <div>
+                                <h4>Optimized Investment Portfolios</h4>
+                                <p>Tailored financial yield estimations designed specifically for regional investors and diaspora partners.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Statistics Section -->
+        <section class="stats-section section-padding">
+            <div class="container stats-grid">
+                <div class="stat-card text-center reveal">
+                    <div class="stat-number" data-target="1500">0</div>
+                    <p class="stat-label">Properties Sold & Leased</p>
+                </div>
+                <div class="stat-card text-center reveal delayed-1">
+                    <div class="stat-number" data-target="98">0</div>
+                    <p class="stat-label">% Satisfied Clients</p>
+                </div>
+                <div class="stat-card text-center reveal delayed-2">
+                    <div class="stat-number" data-target="45">0</div>
+                    <p class="stat-label">Specialist Agents</p>
+                </div>
+                <div class="stat-card text-center reveal delayed-3">
+                    <div class="stat-number" data-target="12">0</div>
+                    <p class="stat-label">Years Firm Experience</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Property Gallery -->
+        <section id="gallery" class="gallery-section section-padding section-light-bg">
+            <div class="container">
+                <div class="section-header text-center reveal">
+                    <span class="section-subtitle">Curated Gallery</span>
+                    <h2 class="section-title">Visual Excellence</h2>
+                    <p class="section-desc">Take a visual stroll through some of our most exclusive premium residences and interior masterpieces.</p>
+                </div>
+                <div class="gallery-grid">
+                    <div class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=600&q=80" alt="Luxury Living Room"></div>
+                    <div class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=600&q=80" alt="Modern Bathroom Design"></div>
+                    <div class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=600&q=80" alt="Vibrant Residence Frontage"></div>
+                    <div class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=600&q=80" alt="Executive Dining Space"></div>
+                    <div class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=600&q=80" alt="Premium Kitchen Layout"></div>
+                    <div class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1615529182904-14819c35db37?auto=format&fit=crop&w=600&q=80" alt="Master Bedroom Setup"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Agent Team Section -->
+        <section id="agents" class="agents-section section-padding">
+            <div class="container">
+                <div class="section-header text-center reveal">
+                    <span class="section-subtitle">Industry Specialists</span>
+                    <h2 class="section-title">Meet Our Senior Consultants</h2>
+                    <p class="section-desc">Committed advisors dedicated to delivering transparent real estate support tailored to you.</p>
+                </div>
+                <div class="agents-grid">
+                    <!-- Agent 1 -->
+                    <div class="agent-card glass-card reveal">
+                        <div class="agent-image-container">
+                            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&q=80" alt="Mustafa Yusuf" class="agent-img">
+                        </div>
+                        <div class="agent-info text-center">
+                            <h3>His ismail</h3>
+                            <p class="agent-role">Principal Founder &amp; CEO</p>
+                            <div class="agent-socials">
+                                <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                                <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                                <a href="#" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Agent 2 -->
+                    <div class="agent-card glass-card reveal delayed-1">
+                        <div class="agent-image-container">
+                            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80" alt="Aminah Warsame" class="agent-img">
+                        </div>
+                        <div class="agent-info text-center">
+                            <h3>Sahra ismail</h3>
+                            <p class="agent-role">Senior Portfolio Strategist</p>
+                            <div class="agent-socials">
+                                <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                                <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                                <a href="#" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Agent 3 -->
+                    <div class="agent-card glass-card reveal delayed-2">
+                        <div class="agent-image-container">
+                            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=400&q=80" alt="Khader Ahmed" class="agent-img">
+                        </div>
+                        <div class="agent-info text-center">
+                            <h3>Abdiasis his</h3>
+                            <p class="agent-role">Commercial Acquisition Manager</p>
+                            <div class="agent-socials">
+                                <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                                <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                                <a href="#" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials-section section-padding section-light-bg">
+            <div class="container">
+                <div class="section-header text-center reveal">
+                    <span class="section-subtitle">Client Reviews</span>
+                    <h2 class="section-title">Trusted By Global Investors</h2>
+                    <p class="section-desc">Read experiences from clients who realized their real estate investments through us.</p>
+                </div>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card glass-card reveal">
+                        <div class="testimonial-header">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80" alt="Abdirahman G." class="client-avatar">
+                            <div>
+                                <h4>Abdirahman G.</h4>
+                                <p class="client-origin">Diaspora Investor (UK)</p>
+                            </div>
+                        </div>
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"Somaliland Property Hub eliminated all spatial verification concerns. Their team secured land plots in Hargeisa seamlessly. Excellent transparency and stellar customer interface."</p>
+                    </div>
+
+                    <div class="testimonial-card glass-card reveal delayed-1">
+                        <div class="testimonial-header">
+                            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80" alt="Yasmin F." class="client-avatar">
+                            <div>
+                                <h4>Yasmin F.</h4>
+                                <p class="client-origin">Business Owner</p>
+                            </div>
+                        </div>
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"Securing prime commercial real estate in Berbera was our strategic milestone this year. Mustafa Yusuf's team gave us market data and assisted throughout the transition."</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq-section section-padding">
+            <div class="container faq-container">
+                <div class="section-header text-center reveal">
+                    <span class="section-subtitle">Information Desk</span>
+                    <h2 class="section-title">Frequently Asked Questions</h2>
+                    <p class="section-desc">Simple, transparent answers to questions commonly raised by buyers and investors.</p>
+                </div>
+                <div class="faq-list">
+                    <div class="faq-item glass-card reveal">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>How is property ownership verified in Somaliland?</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>All listings undergo a rigorous validation methodology verification check involving the municipal council registration systems, ministry records, and physical boundary measurements to ensure a clean deed transfer.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item glass-card reveal">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>Can diaspora buyers acquire property remotely?</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Yes. We offer complete remote documentation handling, verified legal representative setup, secure digital payment channels, and video-vetted walkthroughs of listed lands and structures.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item glass-card reveal">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>What payment methods and schedules do you support?</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>We support secure international wire transfers, modern localized payment integrations, and structured installment options. Payment terms depend on the builder and the structural phase of construction.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding section-light-bg">
+            <div class="container contact-container">
+                <div class="contact-info-side reveal">
+                    <span class="section-subtitle">Reach Out</span>
+                    <h2 class="section-title">Let's Discuss Your Future Property</h2>
+                    <p class="section-desc">Whether you have structural requirements or need assistance exploring your real estate options, our regional office is ready to assist you.</p>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-method-card glass-panel">
+                            <i class="fa-solid fa-envelope"></i>
+                            <div>
+                                <h4>Email Enquiries</h4>
+                                <p>info@somalilandpropertyhub.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-method-card glass-panel">
+                            <i class="fa-solid fa-phone"></i>
+                            <div>
+                                <h4>Call Support</h4>
+                                <p>+252 (0) 63 6629245</p>
+                            </div>
+                        </div>
+                        <div class="contact-method-card glass-panel">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <div>
+                                <h4>Main Head Office</h4>
+                                <p>Main Road, Jigjiga Yar, Hargeisa, Somaliland</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-side glass-card reveal">
+                    <form id="contact-form" class="contact-form">
+                        <h3 class="form-title">Send a Secure Message</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="contact-name">Full Name</label>
+                                <input type="text" id="contact-name" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-email">Email Address</label>
+                                <input type="email" id="contact-email" placeholder="john@example.com" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-subject">Inquiry Subject</label>
+                            <input type="text" id="contact-subject" placeholder="e.g. Booking a Property Tour" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-message">Message</label>
+                            <textarea id="contact-message" rows="5" placeholder="Describe your exact property or investment needs..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Submit Secure Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Map Section -->
+        <section class="map-section">
+            <div class="container-fluid p-0">
+                <div class="map-container">
+                    <!-- Standardized interactive styled embedded OpenStreetMap / Custom Map for elegant modern look -->
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15730.076632490518!2d44.06202456417796!3d9.55138138981993!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x163ce9b80b2a5d21%3A0x6335359c3cb00473!2sJigjiga%20Yar%2C%20Hargeisa!5e0!3m2!1sen!2s!4v1700000000000!5m2!1sen!2s" 
+                        width="100%" 
+                        height="450" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        aria-label="Google Maps view of Jigjiga Yar, Hargeisa">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-area">
+        <div class="container footer-grid">
+            <div class="footer-col brand-col">
+                <a href="#" class="logo footer-logo">
+                    <span class="logo-accent">Somaliland</span> Property Hub
+                </a>
+                <p class="footer-desc">The modern standard for elite property acquisition and real estate investments in Somaliland. Delivering professionalism across residential and agricultural portfolios.</p>
+                <div class="footer-social-links">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h3>Quick Navigation</h3>
+                <ul class="footer-links">
+                    <li><a href="#home">Home Base</a></li>
+                    <li><a href="#properties">Featured Assets</a></li>
+                    <li><a href="#about">Our Expertise</a></li>
+                    <li><a href="#gallery">Image Gallery</a></li>
+                    <li><a href="#agents">Senior Agents</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Property Categories</h3>
+                <ul class="footer-links">
+                    <li><a href="#properties">Premium Villas</a></li>
+                    <li><a href="#properties">Urban Apartments</a></li>
+                    <li><a href="#properties">Agricultural Land</a></li>
+                    <li><a href="#properties">Development Plots</a></li>
+                    <li><a href="#properties">Commercial Spaces</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Newsletter Sign-Up</h3>
+                <p class="footer-desc-small">Receive real estate analytics, newly verified land plots, and listings directly.</p>
+                <form id="newsletter-form" class="newsletter-form">
+                    <input type="email" placeholder="Your Email Address" required>
+                    <button type="submit" aria-label="Subscribe"><i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p>&copy; <span id="current-year"></span> Somaliland Property Hub. All Rights Reserved.</p>
+                <ul class="footer-bottom-links">
+                    <li><a href="#">Privacy Framework</a></li>
+                    <li><a href="#">Terms &amp; Declarations</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/252636629245?text=Hello%20Somaliland%20Property%20Hub%2C%20I%20am%20interested%20in%20your%20listed%20properties." 
+       class="whatsapp-float-btn" 
+       target="_blank" 
+       rel="noopener noreferrer" 
+       aria-label="Connect with our team on WhatsApp">
+        <span class="whatsapp-tooltip">Chat with us</span>
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
